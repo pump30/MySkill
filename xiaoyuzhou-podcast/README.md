@@ -1,8 +1,4 @@
 如果对你有用，请我喝杯咖啡~Please Sponsor,thanks!
-开发该项目共使用 Token 价值～150 元
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/88d01221-c495-4181-882b-c164e3efb666" alt="赞助/收款码" width="220" />
-</p>
 
 # Xiaoyuzhou Podcast Skill
 
