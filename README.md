@@ -95,6 +95,22 @@ https://www.xiaoyuzhoufm.com/episode/<episode_id>
 发邮件 主题xxx 内容xxx               # Natural language trigger
 ```
 
+### [zspace-docker-safe-deploy](./zspace-docker-safe-deploy/)
+
+在极空间 NAS 上安全升级 Docker 服务，并保留经过验证的回滚路径。
+
+**Features:**
+- 部署前记录旧容器配置并备份有状态数据
+- 针对 Docker 代理、GHCR 和 IPv6 下载失败提供逐级降级方案
+- 先预检后切换正式入口，避免把镜像下载成功误报为上线成功
+- 验证容器健康、数据库读写、访问入口、目标 revision 和回滚资产
+
+**Usage:**
+
+```
+升级极空间 NAS 上的 Docker 服务到最新 revision
+```
+
 ## Installation
 
 ```bash
@@ -106,4 +122,5 @@ ln -s "$(pwd)/MySkill/approve-pr" ~/.claude/skills/approve-pr
 ln -s "$(pwd)/MySkill/xiaoyuzhou-podcast" ~/.claude/skills/xiaoyuzhou-podcast
 ln -s "$(pwd)/MySkill/send-email" ~/.claude/skills/send-email
 ln -s "$(pwd)/MySkill/nas-calendar" ~/.claude/skills/nas-calendar
+ln -s "$(pwd)/MySkill/zspace-docker-safe-deploy" ~/.claude/skills/zspace-docker-safe-deploy
 ```
